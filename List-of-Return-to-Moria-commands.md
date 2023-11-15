@@ -70,8 +70,10 @@ Below are the commands from the FGKCheatManager
 |NetworkProfilerAutostop | |  |
 |NetworkProfilerDisable | |  |
 |NetworkProfilerEnable | |  |
-| | |  |
-| | |  |
-| | |  |
-| | |  |
-| | |  |
+|NextInputScheme | |  |
+|PreviousInputScheme | |  |
+|ResetTimeSpeed | |  |
+|Skip | |  |
+|SpeedDownTime | |  |
+|SpeedUpTime | |  |
+|ToggleCharacterDebugText | |  |
