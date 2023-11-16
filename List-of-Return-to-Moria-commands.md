@@ -20,12 +20,10 @@ The following commands are built into Return to Moria vanilla version if the com
 | DestroyPawns    |     | |
 | DestroyServerStatReplicator|     | |
 | DestroyTarget |     | |
-| DisableDebugCamera |     | |
 | DumpChatState |     | |
 | DumpOnlineSessionState|     | |
 | DumpPartyState|     | |
 | DumpVoiceMutingState|     | |
-| EnableDebugCamera|     | |
 | FlushLog|     | |
 | Fly|     | |
 | FreezeFrame|     | |
@@ -48,7 +46,7 @@ The following commands are built into Return to Moria vanilla version if the com
 | Teleport|     | |
 |TestCollisionDistance |     | |
 | ToggleAILogging |     | |
-|ToggleDebugCamera |     | |
+|ToggleDebugCamera |     | Toggles enabling / disabling the debug camera which gives you free roaming through the level |
 | ToggleServerStatReplicatorClientOverwrite|     | |
 | ToggleServerStatReplicatorUpdateStatNet |     | |
 | UpdateSafeArea|     | |
