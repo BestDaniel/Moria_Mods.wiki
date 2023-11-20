@@ -19,7 +19,7 @@ The following commands are built into Return to Moria vanilla version if the com
 | DestroyAllPawnsExceptTarget    |     | |
 | DestroyPawns    |     | |
 | DestroyServerStatReplicator|     | |
-| DestroyTarget |     | |
+| DestroyTarget |     | The player's current target will be removed from the game INCLUDING all instances of that.  For example, if destorytarget is run on dirt, any mineable dirt or ore will be removed from the map meaning no more resources!!!  Floors can be destroyed...|
 | DumpChatState |     | |
 | DumpOnlineSessionState|     | |
 | DumpPartyState|     | |
